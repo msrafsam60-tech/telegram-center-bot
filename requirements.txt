@@ -1,1 +1,8 @@
-python-telegram-bot==21.6
+aiogram>=3.25
+kurigram
+tgcrypto
+py-tgcalls
+cryptography>=44.0.0
+python-dotenv
+qrcode[pil]
+pyzipper
